@@ -1,0 +1,1925 @@
+{
+ "app_version": "2.7.0",
+ "schema_version": "2.4.0",
+ "generated_at": "2026-12-12T03:35:25+00:00",
+ "split_date": "2021-01-01",
+ "totals": {
+  "players": 2809,
+  "teams": 90,
+  "complete": 2523,
+  "batting_hand": 2528,
+  "bowling_style": 1998,
+  "non_bowlers": 526,
+  "current_players": 2422,
+  "historical_players": 387
+ },
+ "teams": [
+  {
+   "team": "Argentina",
+   "players": 24,
+   "complete": 22,
+   "partial": 0,
+   "missing": 2
+  },
+  {
+   "team": "Australia",
+   "players": 49,
+   "complete": 40,
+   "partial": 0,
+   "missing": 9
+  },
+  {
+   "team": "Austria",
+   "players": 30,
+   "complete": 26,
+   "partial": 0,
+   "missing": 4
+  },
+  {
+   "team": "Bahrain",
+   "players": 37,
+   "complete": 35,
+   "partial": 1,
+   "missing": 1
+  },
+  {
+   "team": "Bangladesh",
+   "players": 46,
+   "complete": 42,
+   "partial": 0,
+   "missing": 4
+  },
+  {
+   "team": "Barbados",
+   "players": 13,
+   "complete": 13,
+   "partial": 0,
+   "missing": 0
+  },
+  {
+   "team": "Belgium",
+   "players": 24,
+   "complete": 24,
+   "partial": 0,
+   "missing": 0
+  },
+  {
+   "team": "Bhutan",
+   "players": 29,
+   "complete": 27,
+   "partial": 0,
+   "missing": 2
+  },
+  {
+   "team": "Botswana",
+   "players": 39,
+   "complete": 36,
+   "partial": 0,
+   "missing": 3
+  },
+  {
+   "team": "Brazil",
+   "players": 20,
+   "complete": 19,
+   "partial": 0,
+   "missing": 1
+  },
+  {
+   "team": "Bulgaria",
+   "players": 27,
+   "complete": 27,
+   "partial": 0,
+   "missing": 0
+  },
+  {
+   "team": "Cambodia",
+   "players": 15,
+   "complete": 15,
+   "partial": 0,
+   "missing": 0
+  },
+  {
+   "team": "Cameroon",
+   "players": 21,
+   "complete": 20,
+   "partial": 0,
+   "missing": 1
+  },
+  {
+   "team": "Canada",
+   "players": 44,
+   "complete": 40,
+   "partial": 0,
+   "missing": 4
+  },
+  {
+   "team": "Chile",
+   "players": 20,
+   "complete": 19,
+   "partial": 0,
+   "missing": 1
+  },
+  {
+   "team": "China",
+   "players": 46,
+   "complete": 41,
+   "partial": 0,
+   "missing": 5
+  },
+  {
+   "team": "Cook Islands",
+   "players": 24,
+   "complete": 22,
+   "partial": 0,
+   "missing": 2
+  },
+  {
+   "team": "Costa Rica",
+   "players": 21,
+   "complete": 18,
+   "partial": 0,
+   "missing": 3
+  },
+  {
+   "team": "Croatia",
+   "players": 21,
+   "complete": 21,
+   "partial": 0,
+   "missing": 0
+  },
+  {
+   "team": "Cyprus",
+   "players": 20,
+   "complete": 20,
+   "partial": 0,
+   "missing": 0
+  },
+  {
+   "team": "Czech Republic",
+   "players": 30,
+   "complete": 30,
+   "partial": 0,
+   "missing": 0
+  },
+  {
+   "team": "Denmark",
+   "players": 26,
+   "complete": 23,
+   "partial": 0,
+   "missing": 3
+  },
+  {
+   "team": "England",
+   "players": 58,
+   "complete": 50,
+   "partial": 0,
+   "missing": 8
+  },
+  {
+   "team": "Estonia",
+   "players": 22,
+   "complete": 21,
+   "partial": 0,
+   "missing": 1
+  },
+  {
+   "team": "Eswatini",
+   "players": 27,
+   "complete": 26,
+   "partial": 0,
+   "missing": 1
+  },
+  {
+   "team": "Fiji",
+   "players": 32,
+   "complete": 28,
+   "partial": 0,
+   "missing": 4
+  },
+  {
+   "team": "Finland",
+   "players": 18,
+   "complete": 16,
+   "partial": 0,
+   "missing": 2
+  },
+  {
+   "team": "France",
+   "players": 37,
+   "complete": 35,
+   "partial": 0,
+   "missing": 2
+  },
+  {
+   "team": "Germany",
+   "players": 36,
+   "complete": 33,
+   "partial": 1,
+   "missing": 2
+  },
+  {
+   "team": "Ghana",
+   "players": 18,
+   "complete": 16,
+   "partial": 0,
+   "missing": 2
+  },
+  {
+   "team": "Gibraltar",
+   "players": 20,
+   "complete": 18,
+   "partial": 0,
+   "missing": 2
+  },
+  {
+   "team": "Greece",
+   "players": 29,
+   "complete": 27,
+   "partial": 0,
+   "missing": 2
+  },
+  {
+   "team": "Guernsey",
+   "players": 23,
+   "complete": 12,
+   "partial": 0,
+   "missing": 11
+  },
+  {
+   "team": "Hong Kong",
+   "players": 39,
+   "complete": 38,
+   "partial": 0,
+   "missing": 1
+  },
+  {
+   "team": "India",
+   "players": 83,
+   "complete": 73,
+   "partial": 0,
+   "missing": 10
+  },
+  {
+   "team": "Indonesia",
+   "players": 42,
+   "complete": 39,
+   "partial": 0,
+   "missing": 3
+  },
+  {
+   "team": "Ireland",
+   "players": 47,
+   "complete": 40,
+   "partial": 0,
+   "missing": 7
+  },
+  {
+   "team": "Isle of Man",
+   "players": 27,
+   "complete": 25,
+   "partial": 0,
+   "missing": 2
+  },
+  {
+   "team": "Italy",
+   "players": 25,
+   "complete": 22,
+   "partial": 0,
+   "missing": 3
+  },
+  {
+   "team": "Japan",
+   "players": 34,
+   "complete": 32,
+   "partial": 0,
+   "missing": 2
+  },
+  {
+   "team": "Jersey",
+   "players": 25,
+   "complete": 18,
+   "partial": 0,
+   "missing": 7
+  },
+  {
+   "team": "Kenya",
+   "players": 32,
+   "complete": 31,
+   "partial": 0,
+   "missing": 1
+  },
+  {
+   "team": "Kuwait",
+   "players": 26,
+   "complete": 24,
+   "partial": 0,
+   "missing": 2
+  },
+  {
+   "team": "Lesotho",
+   "players": 34,
+   "complete": 20,
+   "partial": 0,
+   "missing": 14
+  },
+  {
+   "team": "Luxembourg",
+   "players": 20,
+   "complete": 20,
+   "partial": 0,
+   "missing": 0
+  },
+  {
+   "team": "Malawi",
+   "players": 36,
+   "complete": 30,
+   "partial": 1,
+   "missing": 5
+  },
+  {
+   "team": "Malaysia",
+   "players": 37,
+   "complete": 35,
+   "partial": 0,
+   "missing": 2
+  },
+  {
+   "team": "Maldives",
+   "players": 19,
+   "complete": 19,
+   "partial": 0,
+   "missing": 0
+  },
+  {
+   "team": "Mali",
+   "players": 11,
+   "complete": 10,
+   "partial": 0,
+   "missing": 1
+  },
+  {
+   "team": "Malta",
+   "players": 28,
+   "complete": 27,
+   "partial": 0,
+   "missing": 1
+  },
+  {
+   "team": "Mexico",
+   "players": 23,
+   "complete": 18,
+   "partial": 0,
+   "missing": 5
+  },
+  {
+   "team": "Mongolia",
+   "players": 20,
+   "complete": 17,
+   "partial": 0,
+   "missing": 3
+  },
+  {
+   "team": "Mozambique",
+   "players": 32,
+   "complete": 29,
+   "partial": 0,
+   "missing": 3
+  },
+  {
+   "team": "Myanmar",
+   "players": 18,
+   "complete": 13,
+   "partial": 0,
+   "missing": 5
+  },
+  {
+   "team": "Namibia",
+   "players": 26,
+   "complete": 21,
+   "partial": 0,
+   "missing": 5
+  },
+  {
+   "team": "Nepal",
+   "players": 44,
+   "complete": 42,
+   "partial": 0,
+   "missing": 2
+  },
+  {
+   "team": "Netherlands",
+   "players": 37,
+   "complete": 31,
+   "partial": 0,
+   "missing": 6
+  },
+  {
+   "team": "New Zealand",
+   "players": 57,
+   "complete": 49,
+   "partial": 0,
+   "missing": 8
+  },
+  {
+   "team": "Nigeria",
+   "players": 38,
+   "complete": 36,
+   "partial": 0,
+   "missing": 2
+  },
+  {
+   "team": "Norway",
+   "players": 29,
+   "complete": 23,
+   "partial": 0,
+   "missing": 6
+  },
+  {
+   "team": "Oman",
+   "players": 33,
+   "complete": 31,
+   "partial": 0,
+   "missing": 2
+  },
+  {
+   "team": "Pakistan",
+   "players": 52,
+   "complete": 46,
+   "partial": 0,
+   "missing": 6
+  },
+  {
+   "team": "Papua New Guinea",
+   "players": 31,
+   "complete": 28,
+   "partial": 0,
+   "missing": 3
+  },
+  {
+   "team": "Philippines",
+   "players": 20,
+   "complete": 20,
+   "partial": 0,
+   "missing": 0
+  },
+  {
+   "team": "Portugal",
+   "players": 17,
+   "complete": 15,
+   "partial": 0,
+   "missing": 2
+  },
+  {
+   "team": "Qatar",
+   "players": 36,
+   "complete": 34,
+   "partial": 0,
+   "missing": 2
+  },
+  {
+   "team": "Romania",
+   "players": 26,
+   "complete": 26,
+   "partial": 0,
+   "missing": 0
+  },
+  {
+   "team": "Rwanda",
+   "players": 35,
+   "complete": 30,
+   "partial": 0,
+   "missing": 5
+  },
+  {
+   "team": "Samoa",
+   "players": 32,
+   "complete": 25,
+   "partial": 0,
+   "missing": 7
+  },
+  {
+   "team": "Saudi Arabia",
+   "players": 27,
+   "complete": 27,
+   "partial": 0,
+   "missing": 0
+  },
+  {
+   "team": "Scotland",
+   "players": 33,
+   "complete": 31,
+   "partial": 0,
+   "missing": 2
+  },
+  {
+   "team": "Serbia",
+   "players": 26,
+   "complete": 24,
+   "partial": 0,
+   "missing": 2
+  },
+  {
+   "team": "Sierra Leone",
+   "players": 27,
+   "complete": 22,
+   "partial": 0,
+   "missing": 5
+  },
+  {
+   "team": "Singapore",
+   "players": 42,
+   "complete": 40,
+   "partial": 0,
+   "missing": 2
+  },
+  {
+   "team": "South Africa",
+   "players": 68,
+   "complete": 63,
+   "partial": 0,
+   "missing": 5
+  },
+  {
+   "team": "South Korea",
+   "players": 16,
+   "complete": 16,
+   "partial": 0,
+   "missing": 0
+  },
+  {
+   "team": "Spain",
+   "players": 21,
+   "complete": 19,
+   "partial": 0,
+   "missing": 2
+  },
+  {
+   "team": "Sri Lanka",
+   "players": 51,
+   "complete": 42,
+   "partial": 1,
+   "missing": 8
+  },
+  {
+   "team": "Sweden",
+   "players": 36,
+   "complete": 35,
+   "partial": 0,
+   "missing": 1
+  },
+  {
+   "team": "Switzerland",
+   "players": 21,
+   "complete": 20,
+   "partial": 0,
+   "missing": 1
+  },
+  {
+   "team": "Tanzania",
+   "players": 31,
+   "complete": 25,
+   "partial": 0,
+   "missing": 6
+  },
+  {
+   "team": "Thailand",
+   "players": 28,
+   "complete": 27,
+   "partial": 0,
+   "missing": 1
+  },
+  {
+   "team": "Turkey",
+   "players": 26,
+   "complete": 25,
+   "partial": 0,
+   "missing": 1
+  },
+  {
+   "team": "Uganda",
+   "players": 42,
+   "complete": 38,
+   "partial": 0,
+   "missing": 4
+  },
+  {
+   "team": "United Arab Emirates",
+   "players": 41,
+   "complete": 32,
+   "partial": 1,
+   "missing": 8
+  },
+  {
+   "team": "United States of America",
+   "players": 45,
+   "complete": 42,
+   "partial": 0,
+   "missing": 3
+  },
+  {
+   "team": "Vanuatu",
+   "players": 24,
+   "complete": 21,
+   "partial": 0,
+   "missing": 3
+  },
+  {
+   "team": "West Indies",
+   "players": 49,
+   "complete": 44,
+   "partial": 0,
+   "missing": 5
+  },
+  {
+   "team": "Zambia",
+   "players": 14,
+   "complete": 13,
+   "partial": 0,
+   "missing": 1
+  },
+  {
+   "team": "Zimbabwe",
+   "players": 37,
+   "complete": 31,
+   "partial": 1,
+   "missing": 5
+  }
+ ],
+ "bowling_codes": [
+  {
+   "code": "LB",
+   "label": "leg-break",
+   "players": 88
+  },
+  {
+   "code": "LBG",
+   "label": "leg-break googly",
+   "players": 30
+  },
+  {
+   "code": "LF",
+   "label": "left-arm fast",
+   "players": 4
+  },
+  {
+   "code": "LFM",
+   "label": "left-arm fast-medium",
+   "players": 3
+  },
+  {
+   "code": "LM",
+   "label": "left-arm medium",
+   "players": 65
+  },
+  {
+   "code": "LMF",
+   "label": "left-arm medium-fast",
+   "players": 23
+  },
+  {
+   "code": "LS",
+   "label": "left-arm slow",
+   "players": 1
+  },
+  {
+   "code": "LWS",
+   "label": "left-arm wrist-spin",
+   "players": 4
+  },
+  {
+   "code": "OB",
+   "label": "off-break",
+   "players": 330
+  },
+  {
+   "code": "RF",
+   "label": "right-arm fast",
+   "players": 7
+  },
+  {
+   "code": "RFM",
+   "label": "right-arm fast-medium",
+   "players": 29
+  },
+  {
+   "code": "RM",
+   "label": "right-arm medium",
+   "players": 956
+  },
+  {
+   "code": "RMF",
+   "label": "right-arm medium-fast",
+   "players": 364
+  },
+  {
+   "code": "RS",
+   "label": "right-arm slow",
+   "players": 1
+  },
+  {
+   "code": "RSM",
+   "label": "right-arm slow-medium",
+   "players": 7
+  },
+  {
+   "code": "SLA",
+   "label": "slow left-arm orthodox",
+   "players": 86
+  }
+ ],
+ "eras": {
+  "current": {
+   "totals": {
+    "players": 2422,
+    "teams": 89,
+    "complete": 2234,
+    "batting_hand": 2238,
+    "bowling_style": 1761,
+    "non_bowlers": 473
+   },
+   "teams": [
+    {
+     "team": "Argentina",
+     "players": 24,
+     "complete": 22,
+     "partial": 0,
+     "missing": 2
+    },
+    {
+     "team": "Australia",
+     "players": 23,
+     "complete": 22,
+     "partial": 0,
+     "missing": 1
+    },
+    {
+     "team": "Austria",
+     "players": 24,
+     "complete": 21,
+     "partial": 0,
+     "missing": 3
+    },
+    {
+     "team": "Bahrain",
+     "players": 37,
+     "complete": 35,
+     "partial": 1,
+     "missing": 1
+    },
+    {
+     "team": "Bangladesh",
+     "players": 35,
+     "complete": 33,
+     "partial": 0,
+     "missing": 2
+    },
+    {
+     "team": "Barbados",
+     "players": 13,
+     "complete": 13,
+     "partial": 0,
+     "missing": 0
+    },
+    {
+     "team": "Belgium",
+     "players": 24,
+     "complete": 24,
+     "partial": 0,
+     "missing": 0
+    },
+    {
+     "team": "Bhutan",
+     "players": 29,
+     "complete": 27,
+     "partial": 0,
+     "missing": 2
+    },
+    {
+     "team": "Botswana",
+     "players": 35,
+     "complete": 35,
+     "partial": 0,
+     "missing": 0
+    },
+    {
+     "team": "Brazil",
+     "players": 20,
+     "complete": 19,
+     "partial": 0,
+     "missing": 1
+    },
+    {
+     "team": "Bulgaria",
+     "players": 27,
+     "complete": 27,
+     "partial": 0,
+     "missing": 0
+    },
+    {
+     "team": "Cambodia",
+     "players": 15,
+     "complete": 15,
+     "partial": 0,
+     "missing": 0
+    },
+    {
+     "team": "Cameroon",
+     "players": 21,
+     "complete": 20,
+     "partial": 0,
+     "missing": 1
+    },
+    {
+     "team": "Canada",
+     "players": 40,
+     "complete": 38,
+     "partial": 0,
+     "missing": 2
+    },
+    {
+     "team": "Chile",
+     "players": 20,
+     "complete": 19,
+     "partial": 0,
+     "missing": 1
+    },
+    {
+     "team": "China",
+     "players": 39,
+     "complete": 35,
+     "partial": 0,
+     "missing": 4
+    },
+    {
+     "team": "Cook Islands",
+     "players": 24,
+     "complete": 22,
+     "partial": 0,
+     "missing": 2
+    },
+    {
+     "team": "Costa Rica",
+     "players": 21,
+     "complete": 18,
+     "partial": 0,
+     "missing": 3
+    },
+    {
+     "team": "Croatia",
+     "players": 21,
+     "complete": 21,
+     "partial": 0,
+     "missing": 0
+    },
+    {
+     "team": "Cyprus",
+     "players": 20,
+     "complete": 20,
+     "partial": 0,
+     "missing": 0
+    },
+    {
+     "team": "Czech Republic",
+     "players": 30,
+     "complete": 30,
+     "partial": 0,
+     "missing": 0
+    },
+    {
+     "team": "Denmark",
+     "players": 26,
+     "complete": 23,
+     "partial": 0,
+     "missing": 3
+    },
+    {
+     "team": "England",
+     "players": 37,
+     "complete": 35,
+     "partial": 0,
+     "missing": 2
+    },
+    {
+     "team": "Estonia",
+     "players": 22,
+     "complete": 21,
+     "partial": 0,
+     "missing": 1
+    },
+    {
+     "team": "Eswatini",
+     "players": 27,
+     "complete": 26,
+     "partial": 0,
+     "missing": 1
+    },
+    {
+     "team": "Fiji",
+     "players": 22,
+     "complete": 18,
+     "partial": 0,
+     "missing": 4
+    },
+    {
+     "team": "Finland",
+     "players": 18,
+     "complete": 16,
+     "partial": 0,
+     "missing": 2
+    },
+    {
+     "team": "France",
+     "players": 37,
+     "complete": 35,
+     "partial": 0,
+     "missing": 2
+    },
+    {
+     "team": "Germany",
+     "players": 32,
+     "complete": 30,
+     "partial": 1,
+     "missing": 1
+    },
+    {
+     "team": "Ghana",
+     "players": 18,
+     "complete": 16,
+     "partial": 0,
+     "missing": 2
+    },
+    {
+     "team": "Gibraltar",
+     "players": 20,
+     "complete": 18,
+     "partial": 0,
+     "missing": 2
+    },
+    {
+     "team": "Greece",
+     "players": 29,
+     "complete": 27,
+     "partial": 0,
+     "missing": 2
+    },
+    {
+     "team": "Guernsey",
+     "players": 23,
+     "complete": 12,
+     "partial": 0,
+     "missing": 11
+    },
+    {
+     "team": "Hong Kong",
+     "players": 35,
+     "complete": 34,
+     "partial": 0,
+     "missing": 1
+    },
+    {
+     "team": "India",
+     "players": 51,
+     "complete": 47,
+     "partial": 0,
+     "missing": 4
+    },
+    {
+     "team": "Indonesia",
+     "players": 34,
+     "complete": 34,
+     "partial": 0,
+     "missing": 0
+    },
+    {
+     "team": "Ireland",
+     "players": 31,
+     "complete": 30,
+     "partial": 0,
+     "missing": 1
+    },
+    {
+     "team": "Isle of Man",
+     "players": 27,
+     "complete": 25,
+     "partial": 0,
+     "missing": 2
+    },
+    {
+     "team": "Italy",
+     "players": 25,
+     "complete": 22,
+     "partial": 0,
+     "missing": 3
+    },
+    {
+     "team": "Japan",
+     "players": 26,
+     "complete": 24,
+     "partial": 0,
+     "missing": 2
+    },
+    {
+     "team": "Jersey",
+     "players": 25,
+     "complete": 18,
+     "partial": 0,
+     "missing": 7
+    },
+    {
+     "team": "Kenya",
+     "players": 32,
+     "complete": 31,
+     "partial": 0,
+     "missing": 1
+    },
+    {
+     "team": "Kuwait",
+     "players": 24,
+     "complete": 22,
+     "partial": 0,
+     "missing": 2
+    },
+    {
+     "team": "Lesotho",
+     "players": 25,
+     "complete": 20,
+     "partial": 0,
+     "missing": 5
+    },
+    {
+     "team": "Luxembourg",
+     "players": 20,
+     "complete": 20,
+     "partial": 0,
+     "missing": 0
+    },
+    {
+     "team": "Malawi",
+     "players": 28,
+     "complete": 26,
+     "partial": 1,
+     "missing": 1
+    },
+    {
+     "team": "Malaysia",
+     "players": 34,
+     "complete": 34,
+     "partial": 0,
+     "missing": 0
+    },
+    {
+     "team": "Maldives",
+     "players": 14,
+     "complete": 14,
+     "partial": 0,
+     "missing": 0
+    },
+    {
+     "team": "Malta",
+     "players": 28,
+     "complete": 27,
+     "partial": 0,
+     "missing": 1
+    },
+    {
+     "team": "Mexico",
+     "players": 23,
+     "complete": 18,
+     "partial": 0,
+     "missing": 5
+    },
+    {
+     "team": "Mongolia",
+     "players": 20,
+     "complete": 17,
+     "partial": 0,
+     "missing": 3
+    },
+    {
+     "team": "Mozambique",
+     "players": 28,
+     "complete": 27,
+     "partial": 0,
+     "missing": 1
+    },
+    {
+     "team": "Myanmar",
+     "players": 18,
+     "complete": 13,
+     "partial": 0,
+     "missing": 5
+    },
+    {
+     "team": "Namibia",
+     "players": 20,
+     "complete": 18,
+     "partial": 0,
+     "missing": 2
+    },
+    {
+     "team": "Nepal",
+     "players": 40,
+     "complete": 38,
+     "partial": 0,
+     "missing": 2
+    },
+    {
+     "team": "Netherlands",
+     "players": 29,
+     "complete": 24,
+     "partial": 0,
+     "missing": 5
+    },
+    {
+     "team": "New Zealand",
+     "players": 36,
+     "complete": 33,
+     "partial": 0,
+     "missing": 3
+    },
+    {
+     "team": "Nigeria",
+     "players": 32,
+     "complete": 30,
+     "partial": 0,
+     "missing": 2
+    },
+    {
+     "team": "Norway",
+     "players": 29,
+     "complete": 23,
+     "partial": 0,
+     "missing": 6
+    },
+    {
+     "team": "Oman",
+     "players": 29,
+     "complete": 27,
+     "partial": 0,
+     "missing": 2
+    },
+    {
+     "team": "Pakistan",
+     "players": 38,
+     "complete": 36,
+     "partial": 0,
+     "missing": 2
+    },
+    {
+     "team": "Papua New Guinea",
+     "players": 25,
+     "complete": 24,
+     "partial": 0,
+     "missing": 1
+    },
+    {
+     "team": "Philippines",
+     "players": 20,
+     "complete": 20,
+     "partial": 0,
+     "missing": 0
+    },
+    {
+     "team": "Portugal",
+     "players": 17,
+     "complete": 15,
+     "partial": 0,
+     "missing": 2
+    },
+    {
+     "team": "Qatar",
+     "players": 36,
+     "complete": 34,
+     "partial": 0,
+     "missing": 2
+    },
+    {
+     "team": "Romania",
+     "players": 26,
+     "complete": 26,
+     "partial": 0,
+     "missing": 0
+    },
+    {
+     "team": "Rwanda",
+     "players": 33,
+     "complete": 28,
+     "partial": 0,
+     "missing": 5
+    },
+    {
+     "team": "Samoa",
+     "players": 25,
+     "complete": 20,
+     "partial": 0,
+     "missing": 5
+    },
+    {
+     "team": "Saudi Arabia",
+     "players": 27,
+     "complete": 27,
+     "partial": 0,
+     "missing": 0
+    },
+    {
+     "team": "Scotland",
+     "players": 29,
+     "complete": 27,
+     "partial": 0,
+     "missing": 2
+    },
+    {
+     "team": "Serbia",
+     "players": 26,
+     "complete": 24,
+     "partial": 0,
+     "missing": 2
+    },
+    {
+     "team": "Sierra Leone",
+     "players": 26,
+     "complete": 22,
+     "partial": 0,
+     "missing": 4
+    },
+    {
+     "team": "Singapore",
+     "players": 35,
+     "complete": 33,
+     "partial": 0,
+     "missing": 2
+    },
+    {
+     "team": "South Africa",
+     "players": 40,
+     "complete": 38,
+     "partial": 0,
+     "missing": 2
+    },
+    {
+     "team": "South Korea",
+     "players": 14,
+     "complete": 14,
+     "partial": 0,
+     "missing": 0
+    },
+    {
+     "team": "Spain",
+     "players": 21,
+     "complete": 19,
+     "partial": 0,
+     "missing": 2
+    },
+    {
+     "team": "Sri Lanka",
+     "players": 31,
+     "complete": 30,
+     "partial": 0,
+     "missing": 1
+    },
+    {
+     "team": "Sweden",
+     "players": 36,
+     "complete": 35,
+     "partial": 0,
+     "missing": 1
+    },
+    {
+     "team": "Switzerland",
+     "players": 21,
+     "complete": 20,
+     "partial": 0,
+     "missing": 1
+    },
+    {
+     "team": "Tanzania",
+     "players": 29,
+     "complete": 25,
+     "partial": 0,
+     "missing": 4
+    },
+    {
+     "team": "Thailand",
+     "players": 25,
+     "complete": 25,
+     "partial": 0,
+     "missing": 0
+    },
+    {
+     "team": "Turkey",
+     "players": 26,
+     "complete": 25,
+     "partial": 0,
+     "missing": 1
+    },
+    {
+     "team": "Uganda",
+     "players": 34,
+     "complete": 33,
+     "partial": 0,
+     "missing": 1
+    },
+    {
+     "team": "United Arab Emirates",
+     "players": 34,
+     "complete": 30,
+     "partial": 0,
+     "missing": 4
+    },
+    {
+     "team": "United States of America",
+     "players": 39,
+     "complete": 36,
+     "partial": 0,
+     "missing": 3
+    },
+    {
+     "team": "Vanuatu",
+     "players": 20,
+     "complete": 17,
+     "partial": 0,
+     "missing": 3
+    },
+    {
+     "team": "West Indies",
+     "players": 35,
+     "complete": 31,
+     "partial": 0,
+     "missing": 4
+    },
+    {
+     "team": "Zambia",
+     "players": 14,
+     "complete": 13,
+     "partial": 0,
+     "missing": 1
+    },
+    {
+     "team": "Zimbabwe",
+     "players": 37,
+     "complete": 31,
+     "partial": 1,
+     "missing": 5
+    }
+   ],
+   "bowling_codes": [
+    {
+     "code": "LB",
+     "label": "leg-break",
+     "players": 71
+    },
+    {
+     "code": "LBG",
+     "label": "leg-break googly",
+     "players": 26
+    },
+    {
+     "code": "LF",
+     "label": "left-arm fast",
+     "players": 3
+    },
+    {
+     "code": "LFM",
+     "label": "left-arm fast-medium",
+     "players": 2
+    },
+    {
+     "code": "LM",
+     "label": "left-arm medium",
+     "players": 53
+    },
+    {
+     "code": "LMF",
+     "label": "left-arm medium-fast",
+     "players": 23
+    },
+    {
+     "code": "LWS",
+     "label": "left-arm wrist-spin",
+     "players": 4
+    },
+    {
+     "code": "OB",
+     "label": "off-break",
+     "players": 277
+    },
+    {
+     "code": "RF",
+     "label": "right-arm fast",
+     "players": 5
+    },
+    {
+     "code": "RFM",
+     "label": "right-arm fast-medium",
+     "players": 18
+    },
+    {
+     "code": "RM",
+     "label": "right-arm medium",
+     "players": 865
+    },
+    {
+     "code": "RMF",
+     "label": "right-arm medium-fast",
+     "players": 335
+    },
+    {
+     "code": "RS",
+     "label": "right-arm slow",
+     "players": 1
+    },
+    {
+     "code": "RSM",
+     "label": "right-arm slow-medium",
+     "players": 5
+    },
+    {
+     "code": "SLA",
+     "label": "slow left-arm orthodox",
+     "players": 73
+    }
+   ]
+  },
+  "historical": {
+   "totals": {
+    "players": 387,
+    "teams": 44,
+    "complete": 289,
+    "batting_hand": 290,
+    "bowling_style": 237,
+    "non_bowlers": 53
+   },
+   "teams": [
+    {
+     "team": "Australia",
+     "players": 26,
+     "complete": 18,
+     "partial": 0,
+     "missing": 8
+    },
+    {
+     "team": "Austria",
+     "players": 6,
+     "complete": 5,
+     "partial": 0,
+     "missing": 1
+    },
+    {
+     "team": "Bangladesh",
+     "players": 11,
+     "complete": 9,
+     "partial": 0,
+     "missing": 2
+    },
+    {
+     "team": "Botswana",
+     "players": 4,
+     "complete": 1,
+     "partial": 0,
+     "missing": 3
+    },
+    {
+     "team": "Canada",
+     "players": 4,
+     "complete": 2,
+     "partial": 0,
+     "missing": 2
+    },
+    {
+     "team": "China",
+     "players": 7,
+     "complete": 6,
+     "partial": 0,
+     "missing": 1
+    },
+    {
+     "team": "England",
+     "players": 21,
+     "complete": 15,
+     "partial": 0,
+     "missing": 6
+    },
+    {
+     "team": "Fiji",
+     "players": 10,
+     "complete": 10,
+     "partial": 0,
+     "missing": 0
+    },
+    {
+     "team": "Germany",
+     "players": 4,
+     "complete": 3,
+     "partial": 0,
+     "missing": 1
+    },
+    {
+     "team": "Hong Kong",
+     "players": 4,
+     "complete": 4,
+     "partial": 0,
+     "missing": 0
+    },
+    {
+     "team": "India",
+     "players": 32,
+     "complete": 26,
+     "partial": 0,
+     "missing": 6
+    },
+    {
+     "team": "Indonesia",
+     "players": 8,
+     "complete": 5,
+     "partial": 0,
+     "missing": 3
+    },
+    {
+     "team": "Ireland",
+     "players": 16,
+     "complete": 10,
+     "partial": 0,
+     "missing": 6
+    },
+    {
+     "team": "Japan",
+     "players": 8,
+     "complete": 8,
+     "partial": 0,
+     "missing": 0
+    },
+    {
+     "team": "Kuwait",
+     "players": 2,
+     "complete": 2,
+     "partial": 0,
+     "missing": 0
+    },
+    {
+     "team": "Lesotho",
+     "players": 9,
+     "complete": 0,
+     "partial": 0,
+     "missing": 9
+    },
+    {
+     "team": "Malawi",
+     "players": 8,
+     "complete": 4,
+     "partial": 0,
+     "missing": 4
+    },
+    {
+     "team": "Malaysia",
+     "players": 3,
+     "complete": 1,
+     "partial": 0,
+     "missing": 2
+    },
+    {
+     "team": "Maldives",
+     "players": 5,
+     "complete": 5,
+     "partial": 0,
+     "missing": 0
+    },
+    {
+     "team": "Mali",
+     "players": 11,
+     "complete": 10,
+     "partial": 0,
+     "missing": 1
+    },
+    {
+     "team": "Mozambique",
+     "players": 4,
+     "complete": 2,
+     "partial": 0,
+     "missing": 2
+    },
+    {
+     "team": "Namibia",
+     "players": 6,
+     "complete": 3,
+     "partial": 0,
+     "missing": 3
+    },
+    {
+     "team": "Nepal",
+     "players": 4,
+     "complete": 4,
+     "partial": 0,
+     "missing": 0
+    },
+    {
+     "team": "Netherlands",
+     "players": 8,
+     "complete": 7,
+     "partial": 0,
+     "missing": 1
+    },
+    {
+     "team": "New Zealand",
+     "players": 21,
+     "complete": 16,
+     "partial": 0,
+     "missing": 5
+    },
+    {
+     "team": "Nigeria",
+     "players": 6,
+     "complete": 6,
+     "partial": 0,
+     "missing": 0
+    },
+    {
+     "team": "Oman",
+     "players": 4,
+     "complete": 4,
+     "partial": 0,
+     "missing": 0
+    },
+    {
+     "team": "Pakistan",
+     "players": 14,
+     "complete": 10,
+     "partial": 0,
+     "missing": 4
+    },
+    {
+     "team": "Papua New Guinea",
+     "players": 6,
+     "complete": 4,
+     "partial": 0,
+     "missing": 2
+    },
+    {
+     "team": "Rwanda",
+     "players": 2,
+     "complete": 2,
+     "partial": 0,
+     "missing": 0
+    },
+    {
+     "team": "Samoa",
+     "players": 7,
+     "complete": 5,
+     "partial": 0,
+     "missing": 2
+    },
+    {
+     "team": "Scotland",
+     "players": 4,
+     "complete": 4,
+     "partial": 0,
+     "missing": 0
+    },
+    {
+     "team": "Sierra Leone",
+     "players": 1,
+     "complete": 0,
+     "partial": 0,
+     "missing": 1
+    },
+    {
+     "team": "Singapore",
+     "players": 7,
+     "complete": 7,
+     "partial": 0,
+     "missing": 0
+    },
+    {
+     "team": "South Africa",
+     "players": 28,
+     "complete": 25,
+     "partial": 0,
+     "missing": 3
+    },
+    {
+     "team": "South Korea",
+     "players": 2,
+     "complete": 2,
+     "partial": 0,
+     "missing": 0
+    },
+    {
+     "team": "Sri Lanka",
+     "players": 20,
+     "complete": 12,
+     "partial": 1,
+     "missing": 7
+    },
+    {
+     "team": "Tanzania",
+     "players": 2,
+     "complete": 0,
+     "partial": 0,
+     "missing": 2
+    },
+    {
+     "team": "Thailand",
+     "players": 3,
+     "complete": 2,
+     "partial": 0,
+     "missing": 1
+    },
+    {
+     "team": "Uganda",
+     "players": 8,
+     "complete": 5,
+     "partial": 0,
+     "missing": 3
+    },
+    {
+     "team": "United Arab Emirates",
+     "players": 7,
+     "complete": 2,
+     "partial": 1,
+     "missing": 4
+    },
+    {
+     "team": "United States of America",
+     "players": 6,
+     "complete": 6,
+     "partial": 0,
+     "missing": 0
+    },
+    {
+     "team": "Vanuatu",
+     "players": 4,
+     "complete": 4,
+     "partial": 0,
+     "missing": 0
+    },
+    {
+     "team": "West Indies",
+     "players": 14,
+     "complete": 13,
+     "partial": 0,
+     "missing": 1
+    }
+   ],
+   "bowling_codes": [
+    {
+     "code": "LB",
+     "label": "leg-break",
+     "players": 17
+    },
+    {
+     "code": "LBG",
+     "label": "leg-break googly",
+     "players": 4
+    },
+    {
+     "code": "LF",
+     "label": "left-arm fast",
+     "players": 1
+    },
+    {
+     "code": "LFM",
+     "label": "left-arm fast-medium",
+     "players": 1
+    },
+    {
+     "code": "LM",
+     "label": "left-arm medium",
+     "players": 12
+    },
+    {
+     "code": "LS",
+     "label": "left-arm slow",
+     "players": 1
+    },
+    {
+     "code": "OB",
+     "label": "off-break",
+     "players": 53
+    },
+    {
+     "code": "RF",
+     "label": "right-arm fast",
+     "players": 2
+    },
+    {
+     "code": "RFM",
+     "label": "right-arm fast-medium",
+     "players": 11
+    },
+    {
+     "code": "RM",
+     "label": "right-arm medium",
+     "players": 91
+    },
+    {
+     "code": "RMF",
+     "label": "right-arm medium-fast",
+     "players": 29
+    },
+    {
+     "code": "RSM",
+     "label": "right-arm slow-medium",
+     "players": 2
+    },
+    {
+     "code": "SLA",
+     "label": "slow left-arm orthodox",
+     "players": 13
+    }
+   ]
+  }
+ },
+ "by_last_year": [
+  {
+   "year": "2009",
+   "players": 13,
+   "complete": 10
+  },
+  {
+   "year": "2010",
+   "players": 8,
+   "complete": 7
+  },
+  {
+   "year": "2011",
+   "players": 10,
+   "complete": 6
+  },
+  {
+   "year": "2012",
+   "players": 14,
+   "complete": 11
+  },
+  {
+   "year": "2013",
+   "players": 14,
+   "complete": 10
+  },
+  {
+   "year": "2014",
+   "players": 25,
+   "complete": 20
+  },
+  {
+   "year": "2015",
+   "players": 12,
+   "complete": 10
+  },
+  {
+   "year": "2016",
+   "players": 27,
+   "complete": 21
+  },
+  {
+   "year": "2017",
+   "players": 8,
+   "complete": 6
+  },
+  {
+   "year": "2018",
+   "players": 63,
+   "complete": 37
+  },
+  {
+   "year": "2019",
+   "players": 163,
+   "complete": 128
+  },
+  {
+   "year": "2020",
+   "players": 30,
+   "complete": 23
+  },
+  {
+   "year": "2021",
+   "players": 88,
+   "complete": 82
+  },
+  {
+   "year": "2022",
+   "players": 136,
+   "complete": 124
+  },
+  {
+   "year": "2023",
+   "players": 199,
+   "complete": 185
+  },
+  {
+   "year": "2024",
+   "players": 309,
+   "complete": 286
+  },
+  {
+   "year": "2025",
+   "players": 464,
+   "complete": 422
+  },
+  {
+   "year": "2026",
+   "players": 1226,
+   "complete": 1135
+  }
+ ],
+ "protected": true,
+ "accounts": 6
+}
